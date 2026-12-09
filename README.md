@@ -129,9 +129,9 @@ These documents describe the design methodology, suspension theory, structural a
 
 ## Author
 
-**Pooya Zare Baravati**
+**Yash Gughane**
 
-MSc Student in Autonomous Vehicle Engineering
+Btech Student in Mechanical Engineering
 
 ---
 
